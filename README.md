@@ -1,20 +1,31 @@
-# Unemployment Analysis
+# Unemployment Analysis in India
 
-A Data Science project focused on exploring unemployment trends, identifying patterns, and understanding changes in unemployment rates using Python.
+A Data Science project focused on analyzing unemployment trends in India, identifying regional patterns, and understanding changes in unemployment rates using Python.
 
 ## Project Overview
 
-This project analyzes unemployment data to understand how unemployment rates change over time and how they vary across different regions.
+This project explores unemployment data in India using two datasets. It aims to understand unemployment trends over time, compare unemployment rates across different regions, and examine the relationship between unemployment and labour participation.
 
-The analysis will include data cleaning, exploratory data analysis (EDA), trend analysis, and data visualization.
+The project uses Python libraries for data cleaning, exploratory data analysis (EDA), statistical analysis, and visualization.
 
 ## Objectives
 
 - Analyze unemployment trends over time.
-- Compare unemployment rates across different regions.
-- Identify patterns and changes in unemployment.
-- Create meaningful visualizations.
-- Generate insights from the dataset.
+- Compare unemployment rates across different regions of India.
+- Identify regions with the highest and lowest average unemployment rates.
+- Study employment and labour participation patterns.
+- Examine correlations between numerical variables.
+- Compare unemployment before and during the COVID-19 period.
+- Generate meaningful insights through data visualization.
+
+## Datasets
+
+The project uses two datasets:
+
+1. **Unemployment in India**
+2. **Unemployment Rate up to November 2020**
+
+**Dataset Source:** [Kaggle – Unemployment in India](https://www.kaggle.com/datasets/gokulrajkmv/unemployment-in-india)
 
 ## Technologies Used
 
@@ -30,9 +41,15 @@ The analysis will include data cleaning, exploratory data analysis (EDA), trend 
 ```text
 CodeAlpha_UnemploymentAnalysis/
 │
-├── data/                 # Dataset files
-├── notebooks/            # Jupyter notebooks
-├── visualizations/       # Generated charts
+├── data/
+│   ├── Unemployment in India.csv
+│   └── Unemployment_Rate_upto_11_2020.csv
+│
+├── notebooks/
+│   └── 01_data_understanding.ipynb
+│
+├── visualizations/
+│
 ├── README.md
 ├── requirements.txt
 └── .gitignore
@@ -41,11 +58,26 @@ CodeAlpha_UnemploymentAnalysis/
 ## Project Workflow
 
 1. Data Collection
-2. Data Cleaning and Preprocessing
-3. Exploratory Data Analysis
-4. Unemployment Trend Analysis
-5. Data Visualization
-6. Insights and Conclusions
+2. Data Loading and Understanding
+3. Data Cleaning and Preprocessing
+4. Exploratory Data Analysis (EDA)
+5. Statistical Analysis
+6. Regional Unemployment Analysis
+7. Monthly Unemployment Trend Analysis
+8. Correlation Analysis
+9. COVID-19 Impact Comparison
+10. Data Visualization
+11. Insights and Conclusions
+
+## Key Analysis Performed
+
+- Examined the distribution of unemployment rates.
+- Calculated average unemployment rates across regions.
+- Identified the 10 regions with the highest and lowest average unemployment rates.
+- Analysed monthly unemployment trends.
+- Compared employment and labour participation across regions.
+- Created correlation heatmaps to examine relationships between numerical variables.
+- Compared unemployment rates before and during COVID-19.
 
 ## Installation and Setup
 
@@ -67,21 +99,29 @@ Create a virtual environment:
 python -m venv venv
 ```
 
-Activate it on Windows:
+Activate the environment on Windows:
 
 ```bash
 venv\Scripts\activate
 ```
 
-Install dependencies:
+Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
+Launch Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Open the notebook inside the `notebooks` folder to explore the analysis.
+
 ## Project Status
 
-Currently in development.
+Core data cleaning and exploratory data analysis have been completed. Final insights, documentation, and project review are in progress.
 
 ## Author
 
